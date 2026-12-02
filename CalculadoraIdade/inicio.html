@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Idade</title>
+    <style>
+        body{
+            background-color: rgb(51, 112, 7);
+            font: normal 25pt arial;
+        }
+        h1{
+            text-align: center;
+            color: rgb(66, 246, 30);
+        }
+    </style>
+</head>
+<body>
+    <h1>Calculadora de idade</h1>
+    <script>
+        let x = window.prompt("Digite a sua idade")
+        let y = window.prompt("Digite o seu nome")
+        let ano = 2026 - x
+
+        if(x >= 18){
+            document.write(`Ola ${y} você tem ${x} anos, você nasceu no ano de ${ano} e você é maior de idade`)
+        }else {
+            document.write(`Ola ${y} você tem ${x} anos, você nasceu no ano de ${ano} e você é menor de idade`)
+        }
+    </script>
+</body>
+</html>
