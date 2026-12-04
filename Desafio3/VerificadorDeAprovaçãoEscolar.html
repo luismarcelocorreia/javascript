@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificador de aprovação escolar</title>
+    <style>
+        h1{
+            font: 20 normal arial;
+            color: black;
+            text-align: center;
+        }
+        h2{
+            color: rgb(56, 55, 55);
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Verificador de aprovação escolar</h1>
+    <h2 id="resultado"></h2>
+    <script>
+        let nota = Number(prompt("Digite a sua nota"))
+        if(nota >= 7){
+            window.document.getElementById("resultado").innerHTML = "Aprovado"
+        }else{
+            window.document.getElementById("resultado").innerHTML = "Reprovado"
+        }
+    </script>
+</body>
+</html>
