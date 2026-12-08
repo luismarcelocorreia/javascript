@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificação de Idade</title>
+    <style>
+        h1{
+            color: black;
+            font: 25px normal Arial;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Verificação de Idade</h1>
+    <script>
+        let idade = Number(prompt("Digite a sua idade"))
+        if(idade < 12){
+            window.alert("Você é uma criança")
+        }else if(idade < 18){
+            window.alert("Você é um adolescente")
+        }else if(idade >= 18 ){
+            window.alert("Você é um adulto")
+        }else if(idade < 0){
+            window.alert("A sua idade foi invalida, aperte F5 e tente novamente")
+        }else{
+            window.alert("A sua idade foi invalida, aperte F5 e tente novamente")
+        }
+    </script>
+</body>
+</html>
